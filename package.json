@@ -1,0 +1,9 @@
+{
+  "name": "critter-clash",
+  "version": "1.0.0",
+  "description": "Multiplayer quiz battle game: host with a code, players join from any browser.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "8.18.3" }
+}
